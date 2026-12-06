@@ -1,0 +1,39 @@
+{
+  "name": "sahel-mono-digits",
+  "version": "3.4.1",
+  "author": "Qaher Marufiazar",
+  "license": "OFL-1.1",
+  "description": "A modified version of the Sahel font with monospaced Persian, Kurdish, and Arabic digits.",
+  "keywords": [
+    "font",
+    "typography",
+    "sahel",
+    "persian",
+    "farsi",
+    "kurdish",
+    "arabic",
+    "rtl",
+    "digits",
+    "monospaced-digits",
+    "tabular-numbers",
+    "webfont",
+    "woff2"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qah-er/sahel-mono-digits.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qah-er/sahel-mono-digits/issues"
+  },
+  "homepage": "https://github.com/qah-er/sahel-mono-digits#readme",
+  "files": [
+    "dist/",
+    "LICENSE.txt",
+    "LICENSE-APACHE-2.0.txt",
+    "README.md",
+    "README.en.md",
+    "preview.gif"
+  ],
+  "style": "dist/font-face.css"
+}
