@@ -1,5 +1,4 @@
-[![Version](https://img.shields.io/badge/version-3.4.1-blue.svg)](https://github.com/qah-er/sahel-mono-digits/releases/tag/3.4.1)
-[![License: OFL-1.1](https://img.shields.io/badge/license-OFL--1.1-green.svg)](LICENSE.txt)
+[![Version](https://img.shields.io/badge/version-3.4.1-blue.svg)](https://github.com/qah-er/sahel-mono-digits/releases/tag/3.4.1) [![License: OFL-1.1](https://img.shields.io/badge/license-OFL--1.1-green.svg)](LICENSE.txt) [![Live Demo](https://img.shields.io/badge/Sahel_Mono_Digits-Live_Demo-blue)](https://qah-er.github.io/sahel-mono-digits/)
 
 ## Preview
 ![preview](preview.gif)
